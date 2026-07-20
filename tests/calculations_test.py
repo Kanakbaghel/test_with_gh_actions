@@ -1,7 +1,7 @@
 # System Modules
 import sys
 import os
-
+pytest --cov=src --verbose
 # Installed Modules
 import pytest
 
